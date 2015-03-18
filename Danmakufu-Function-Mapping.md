@@ -1,4 +1,4 @@
-#Math Functions
+###Math Functions
 
 |Danmakufu Function|DanmakuUnity2D Function|Notes|
 |:--|:--|:--|
@@ -26,3 +26,22 @@
 |floor|[Mathf.Floor](http://docs.unity3d.com/ScriptReference/Mathf.Floor.html)|
 |absolute|[Mathf.Abs](http://docs.unity3d.com/ScriptReference/Mathf.Abs.html)|
 |modc|No Equivalent|
+
+\* - can be used with Vectors as well (Vector addition, subtraction, scalar multiplication, and scalar division)
+
+###Text Functions
+|Danmakufu Function|DanmakuUnity2D Function|Notes|
+|:--|:--|:--|
+|InstallFont|No Direct Equivalent|Fonts are imported as Assets instead.[See here](http://docs.unity3d.com/Manual/class-Font.html).|
+|ToString|[Object.ToString](https://msdn.microsoft.com/en-us/library/system.object.tostring%28v=vs.110%29.aspx)|Standard C# object function, usually not needed, is automatically called when working with strings|
+|IntToString|[Int.ToString](https://msdn.microsoft.com/en-us/library/6t7dwaa5%28v=vs.110%29.aspx)|Standard C# integer function, usually not needed, is automatically called when working with strings|
+|itoa|No Equivalent|Generally not needed, use Int.ToString instead. **|
+|rtoa|No Equivalent|Generally not needed, use Float.ToString instead. **|
+|rtos|No Equivalent|Generally not needed, use Float.ToString instead. **|
+|vtos|No Equivalent|Generally not needed, call ToString on the variable instead. **|
+|atoi|[Integer.Parse](https://msdn.microsoft.com/en-us/library/b3h1hf19%28v=vs.110%29.aspx)||
+|ator|[Float.Parse](https://msdn.microsoft.com/en-us/library/2thct5cb%28v=vs.110%29.aspx)||
+|TrimString|[String.Trim](https://msdn.microsoft.com/en-us/library/t97s7bs3%28v=vs.110%29.aspx)||
+|SplitString|[String.Split](https://msdn.microsoft.com/en-us/library/tabh47cf%28v=vs.110%29.aspx)||
+
+** - If custom number formatting is needed, [see here.](https://msdn.microsoft.com/en-us/library/dwhawy9k%28v=vs.110%29.aspx)
