@@ -45,3 +45,9 @@
 |SplitString|[String.Split](https://msdn.microsoft.com/en-us/library/tabh47cf%28v=vs.110%29.aspx)||
 
 ** - If custom number formatting is needed, [see here.](https://msdn.microsoft.com/en-us/library/dwhawy9k%28v=vs.110%29.aspx)
+
+###Debug Functions
+|Danmakufu Function|DanmakuUnity2D Function|Notes|
+|:--|:--|:--|
+|WriteLog|[Debug.Log](http://docs.unity3d.com/ScriptReference/Debug.Log.html), [Debug.LogError](http://docs.unity3d.com/ScriptReference/Debug.LogError.html), [Debug.LogException](http://docs.unity3d.com/ScriptReference/Debug.LogException.html), [Debug.LogWarning](http://docs.unity3d.com/ScriptReference/Debug.LogWarning.html)||
+|RaiseError|[throws](https://msdn.microsoft.com/en-us/library/1ah5wsex.aspx)|More on exception handling [here](https://msdn.microsoft.com/en-us/library/ms173162.aspx)|
