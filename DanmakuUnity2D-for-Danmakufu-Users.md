@@ -23,3 +23,16 @@ The goal of DanmakuUnity2D is to create an beginner friendly Danmakufu-alternati
   * [2D Circle Colliders](http://docs.unity3d.com/Manual/class-CircleCollider2D.html) define a circular hitbox. Very high performance. Use whenever possible.
   * [2D Box Colliders](http://docs.unity3d.com/Manual/class-BoxCollider2D.html) define a rectangular hitbox. Good performance, but should try to avoid using too many of these.
   * [2D Polygon Colliders](http://docs.unity3d.com/Manual/class-BoxCollider2D.html) and [Edge Colliders](http://docs.unity3d.com/Manual/class-EdgeCollider2D.html) are for free form colliders for more complex geometry. Generally speaking, these are very computationally expensive, try to use as few of these as possible.
+
+###Scripting
+* C# and Unity are object-oriented, Danmakufu is largely procedural.
+* Tasks in PH3 are equivalent to [Coroutines](http://docs.unity3d.com/Manual/Coroutines.html) in Unity
+ * Tasks are defined as normal functions, except with a return type of `IEnumerator` or `IEnumerable`
+ * Start one via `StartCoroutine(task(parameters...))`
+ * Yielding is more dynamic in Unity than in PH3. `yield return <YieldInstruction>` is used to yield, where `<YieldInstruction>` is a subclass of [YieldInstruction](http://docs.unity3d.com/ScriptReference/YieldInstruction.html)
+
+##DanmakuUnity2D Specific Differences
+* In PH3, a shot or item is just like any other object and can be manipulated as such. In DanmakuUnity2D, for the sake of optimization, shots (Projectiles) and items are stripped down normal .NET/Mono objects and do not have the same capabilities that normal Unity GameObjects do. The only editable parameters for each shot is exposed to scripting in by the Projectile class.
+ * For the most part, this simply means you cannot attach additional components to shots or items.
+* Shots and Items are not deleted/destroyed, nor created. They are pooled. Instead of deleting a shot, you deactivate it instead. Instead of directly creating a shot, you get one from the ProjectileManager's pool instead.
+* In Danmakufu there is a distinction between player shots and enemy shots. In DanmakuUnity2D, there is no built in distinction, you will need to create your own via custom collision settings.
