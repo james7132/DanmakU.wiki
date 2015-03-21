@@ -18,7 +18,7 @@ The goal of DanmakuUnity2D is to create an beginner friendly Danmakufu-alternati
  * Other renderers like [Line Renderers](http://docs.unity3d.com/Manual/class-LineRenderer.html), [Trail Renderers](http://docs.unity3d.com/Manual/class-TrailRenderer.html), and other rendering options like [Particle Systems](http://docs.unity3d.com/Manual/ParticleSystems.html) can be added for more visual effects.
 
 ####Object Animation
-* [Animators](http://docs.unity3d.com/Manual/Animator.html) are components, used with Animation assets created inside the Unity Editor, can be used to quickly create dynamic animations over a large range of animatable variables. Adding these animations to scripts is usually no more than 3-5 lines of code, and is generally easier for artists/animators to work with than straight scripting.
+* [Animators](http://docs.unity3d.com/Manual/Animator.html) are Components that, when used with Animation assets created inside the Unity Editor, can be used to quickly create dynamic animations over a large range of animatable variables. Adding these animations to scripts is usually no more than 3-5 lines of code, and is generally easier for artists/animators to work with than straight scripting.
 
 ####Object Collision Detection/Physics
  * Colliders are Components that are added to define hitboxes or general. There are both 2D and 3D colliders. DanmakuUnity2D uses only 2D physics so 3D colliders are generally not advised to be used. Rotating the GameObject via its Transform also rotates the colliders accordingly.
