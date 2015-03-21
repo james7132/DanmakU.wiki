@@ -1,0 +1,25 @@
+This is just a quick rundown of the differences between Danmakufu and DanmakuUnity2D. For differences in scripting, see the [Danmakufu Function Mapping](https://github.com/james7132/DanmakuUnity2D/wiki/Danmakufu-Function-Mapping)
+
+The goal of DanmakuUnity2D is to create an beginner friendly Danmakufu-alternative that isn't as heavily geared toward scripting, so a lot of what is done in Danmakufu as scripting functions are displaced to more user-friendly components.
+
+##General Unity Differences
+###Objects
+* Everything that interacts within the game in Unity (not just DanmakuUnity2D) is represented as a [GameObject](http://docs.unity3d.com/Manual/GameObjects.html). These are similar to PH3's objects, but with a few differences.
+ * GameObjects by themselves contain nothing but 3D position/orientation data in their [Transform](http://docs.unity3d.com/Manual/Transforms.html) Component.
+ * Functionality is added by attaching additional Components.
+ * Custom scripted functionality is added by user made components via [MonoBehaviors](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html), which is essentially embedded C# code that can interact with other attached Components. Also since it's just C# code, it can interact with any standard .NET/Mono constructs. Can also be written in JavaScript or Boo. Though generally advised just to stick with C#.
+* When it comes to scripting; however, there is a distinction between Unity Engine objects (GameObjects, Components, Assets, etc), and standard C# objects. Standard C# objects have no direct representation in the game itself, and is largely for data management only.
+ * This distinction is important as while most of the objects in a DanmakuUnity2D game is a Unity Engine object, certain others are only represented as a standard C# object, namely all Projectiles or Items. 
+
+####Object Rendering
+* Renderers are Components added to render objects in certain ways. 
+  * [Sprite Renderers](http://docs.unity3d.com/Manual/class-SpriteRenderer.html) are probably going to be the most commonly used, as they render 2D sprites.
+  * [Mesh Renderers](http://docs.unity3d.com/Manual/class-MeshRenderer.html) are likely to be less used, as they are more for 3D objects
+ * Other renderers like [Line Renderers](http://docs.unity3d.com/Manual/class-LineRenderer.html), [Trail Renderers](http://docs.unity3d.com/Manual/class-TrailRenderer.html), and other rendering options like [Particle Systems](http://docs.unity3d.com/Manual/ParticleSystems.html) can be added for more visual effects.
+
+####Object Collision Detection/Physics
+ * Colliders are Components that are added to define hitboxes or general. There are both 2D and 3D colliders. DanmakuUnity2D uses only 2D physics so 3D colliders are generally not advised to be used. Rotating the GameObject via its Transform also rotates the colliders accordingly.
+  * Multiple colliders can be added for more complex hitbox geometry.
+  * [2D Circle Colliders](http://docs.unity3d.com/Manual/class-CircleCollider2D.html) define a circular hitbox. Very high performance. Use whenever possible.
+  * [2D Box Colliders](http://docs.unity3d.com/Manual/class-BoxCollider2D.html) define a rectangular hitbox. Good performance, but should try to avoid using too many of these.
+  * [2D Polygon Colliders](http://docs.unity3d.com/Manual/class-BoxCollider2D.html) and [Edge Colliders](http://docs.unity3d.com/Manual/class-EdgeCollider2D.html) are for free form colliders for more complex geometry. Generally speaking, these are very computationally expensive, try to use as few of these as possible.
