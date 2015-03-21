@@ -3,13 +3,14 @@ This is just a quick rundown of the differences between Danmakufu and DanmakuUni
 The goal of DanmakuUnity2D is to create an beginner friendly Danmakufu-alternative that isn't as heavily geared toward scripting, so a lot of what is done in Danmakufu as scripting functions are displaced to more user-friendly components.
 
 ##General Unity Differences
+* In Danmakufu most positions are dealt with using direct X, Y, Z coordinates and Roll, Pitch, Yaw for rotation. In Unity, position is represented using 2D and 3D Vectors ([Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) and [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html). 3D rotation generally uses [Quaternions](http://docs.unity3d.com/ScriptReference/Quaternion.html). The engine supports most vector math functions like dot product, cross product, addition, scaling, etc.
 ###Objects
 * Everything that interacts within the game in Unity (not just DanmakuUnity2D) is represented as a [GameObject](http://docs.unity3d.com/Manual/GameObjects.html). These are similar to PH3's objects, but with a few differences.
  * GameObjects by themselves contain nothing but 3D position/orientation data in their [Transform](http://docs.unity3d.com/Manual/Transforms.html) Component.
  * Functionality is added by attaching additional Components.
  * Custom scripted functionality is added by user made components via [MonoBehaviors](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html), which is essentially embedded C# code that can interact with other attached Components. Also since it's just C# code, it can interact with any standard .NET/Mono constructs. Can also be written in JavaScript or Boo. Though generally advised just to stick with C#.
 * When it comes to scripting; however, there is a distinction between Unity Engine objects (GameObjects, Components, Assets, etc), and standard C# objects. Standard C# objects have no direct representation in the game itself, and is largely for data management only.
- * This distinction is important as while most of the objects in a DanmakuUnity2D game is a Unity Engine object, certain others are only represented as a standard C# object, namely all Projectiles or Items. 
+ * This distinction is important as while most of the objects in a DanmakuUnity2D game is a Unity Engine object, certain others are only represented as a standard C# object, namely all Projectiles or Items.
 
 ####Object Rendering
 * Renderers are Components added to render objects in certain ways. 
@@ -33,6 +34,8 @@ The goal of DanmakuUnity2D is to create an beginner friendly Danmakufu-alternati
  * Tasks are defined as normal functions, except with a return type of `IEnumerator` or `IEnumerable`
  * Start one via `StartCoroutine(task(parameters...))`
  * Yielding is more dynamic in Unity than in PH3. `yield return <YieldInstruction>` is used to yield, where `<YieldInstruction>` is a subclass of [YieldInstruction](http://docs.unity3d.com/ScriptReference/YieldInstruction.html)
+* Unity heavily utilizes value serialization. Instead of defining the value in the script itself like `let bulletVelocity = 20;`, by adding either a public instance variable or forcibly serialized private variable like `public bulletVelocity = 20` allows Unity to expose the variable in the Inspector as an editable value. For example, in the image below, all of the variables serialized can be edited directly without editing the underlying script itself. This allows for easy editing/balancing of scripts without needing to recompile/restart the program.
+![Inspector Image](http://i.imgur.com/QLQJQUu.png)
 
 ##DanmakuUnity2D Specific Differences
 * In PH3, a shot or item is just like any other object and can be manipulated as such. In DanmakuUnity2D, for the sake of optimization, shots (Projectiles) and items are stripped down normal .NET/Mono objects and do not have the same capabilities that normal Unity GameObjects do. The only editable parameters for each shot is exposed to scripting in by the Projectile class.
