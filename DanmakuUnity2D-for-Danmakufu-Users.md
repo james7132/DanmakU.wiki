@@ -38,12 +38,14 @@ The goal of DanmakuUnity2D is to create an beginner friendly Danmakufu-alternati
 ![Inspector Image](http://i.imgur.com/QLQJQUu.png)
 
 ##DanmakuUnity2D Specific Differences
-* In PH3, a shot or item is just like any other object and can be manipulated as such. In DanmakuUnity2D, for the sake of optimization, shots (Projectiles) and items are stripped down normal .NET/Mono objects and do not have the same capabilities that normal Unity GameObjects do. The only editable parameters for each shot is exposed to scripting in by the Projectile class.
+* In PH3, a shot or item is just like any other object and can be manipulated as such. In DanmakuUnity2D, for the sake of optimization, shots (Projectiles) and items are normal .NET/Mono objects and do not have the same capabilities that normal Unity GameObjects do. The only editable parameters for each shot is exposed to scripting in by the respective classes.
  * For the most part, this simply means you cannot attach additional components to shots or items.
-* Shots and Items are not deleted/destroyed, nor created. They are pooled. Instead of deleting a shot, you deactivate it instead. Instead of directly creating a shot, you get one from the ProjectileManager's pool instead.
+* Shots and Items are not deleted/destroyed, nor created. They are pooled. Instead of deleting a shot, you deactivate it instead. Instead of directly creating a shot, you get one from the Projectile pool instead.
 * In Danmakufu there is a distinction between player shots and enemy shots. In DanmakuUnity2D, there is no built in distinction, you will need to create your own via custom collision settings.
 
 ###Collision Detection
 * All DanmakuUnity2D objects only have one circular hitbox. Additional hitboxes cannot be attached. The radius of the circle used and the offset from the centeroid of the bullet can be edited at runtime.
-* All DanmakuUnity2D objects cannot collide with each other. Projectiles cannot collide with other projectiles, items, or any other custom object made by DanmakuUnity2D. (This does not include any UnityEngine derived components)
+* All DanmakuUnity2D objects cannot collide with each other. Projectiles cannot collide with other projectiles, items, or any other custom object made by DanmakuUnity2D. (This does not include any UnityEngine derived components).
 * All DanmakuUnity2D objects can only collide with 2D UnityEngine colliders with an instance of IProjectileCollider attached.
+* Unlike Danmakufu, collision detection for DanmakuUnity2D Projectiles and Items do not need to be set each frame.
+* Both Unity and Danmakufu have options for discrete (SetShotIntersectionCircle) and continuous (SetShotIntersectionLine) collision detection. In Danmakufu, you would need to manually choose which one to use with each bullet. In DanmakuUnity2D, discrete vs continuous collision detection is automatic. If a DanmakuUnity2D object (Projectile, Items, etc) moves more than half the size of it's collider in one frame, continuous collision detection will be used, otherwise discrete detection will be used.
