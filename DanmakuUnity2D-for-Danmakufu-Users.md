@@ -42,3 +42,8 @@ The goal of DanmakuUnity2D is to create an beginner friendly Danmakufu-alternati
  * For the most part, this simply means you cannot attach additional components to shots or items.
 * Shots and Items are not deleted/destroyed, nor created. They are pooled. Instead of deleting a shot, you deactivate it instead. Instead of directly creating a shot, you get one from the ProjectileManager's pool instead.
 * In Danmakufu there is a distinction between player shots and enemy shots. In DanmakuUnity2D, there is no built in distinction, you will need to create your own via custom collision settings.
+
+###Collision Detection
+* All DanmakuUnity2D objects only have one circular hitbox. Additional hitboxes cannot be attached. The radius of the circle used and the offset from the centeroid of the bullet can be edited at runtime.
+* All DanmakuUnity2D objects cannot collide with each other. Projectiles cannot collide with other projectiles, items, or any other custom object made by DanmakuUnity2D. (This does not include any UnityEngine derived components)
+* All DanmakuUnity2D objects can only collide with 2D UnityEngine colliders with an instance of IProjectileCollider attached.
