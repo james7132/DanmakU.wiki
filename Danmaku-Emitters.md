@@ -8,3 +8,5 @@ Required:
 Optional:
 * Fire Modifiers -  In what kind of Pattern should it fire.
 * Danmaku Control Behaviors - How should the bullets fired behave.
+
+`DanmakuEmitter` is a sealed class, and cannot be inherited from or customized.
