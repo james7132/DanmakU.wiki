@@ -25,7 +25,7 @@ Given a Danmaku `d` and a IDanmakuController/DanmakuController delegate `danmaku
 `d.RemoveController(danmakuController);`
 
 ##Danmaku Control Behaviors and Controller Wrapper Behaviors
-Danmaku Controllers (the implementers of IDanmakuController) are not necessarily sublclasses of `UnityEngine.Object`, and thus it may be impossible to allow it to be attached to Unity GameObjects directly.
+Danmaku Controllers (the implementers of `IDanmakuController`) are not necessarily sublclasses of `UnityEngine.Object`, and thus it may be impossible to allow it to be attached to Unity GameObjects directly.
 
 To circumvent this, DanmakuControlBehaviors are IDanmakuController implementers that also are subclasses of MonoBehavior and can be used as Danmaku Controllers as needed, and can be defined from the Inspector.
 
