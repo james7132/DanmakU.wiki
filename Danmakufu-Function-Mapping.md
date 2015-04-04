@@ -1,3 +1,10 @@
+###Index
+1. [Math Functions](https://github.com/james7132/DanmakuUnity2D/wiki/Danmakufu-Function-Mapping#math-functions)
+2. [Shot Functions](https://github.com/james7132/DanmakuUnity2D/wiki/Danmakufu-Function-Mapping#shot-functions)
+3. [Object Functions](https://github.com/james7132/DanmakuUnity2D/wiki/Danmakufu-Function-Mapping#object-functions)
+ 1. [General Object Functions](https://github.com/james7132/DanmakuUnity2D/wiki/Danmakufu-Function-Mapping#general-object-functions)
+ 2. 
+
 #Math Functions
 |Danmakufu Function|DanmakuUnity2D Function|Notes|
 |:--|:--|:--|
@@ -63,7 +70,7 @@
 |Obj_GetValue, Obj_GetValueD, Obj_SetValue, Obj_SetValueD, Obj_DeleteValue, Obj_IsValueExists|No direct equivalent|Use the provided variables or make your own in your own custom scripts instead|
 |Obj_GetType|[Object.GetType](https://msdn.microsoft.com/en-us/library/system.object.gettype%28v=vs.110%29.aspx)||
 
-#Object Shot Functions
+##Object Shot Functions
 
 |Danmakufu Function|DanmakuUnity2D Function|Notes|
 |:--|:--|:--|
