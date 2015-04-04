@@ -3,7 +3,8 @@
 2. [Shot Functions](https://github.com/james7132/DanmakuUnity2D/wiki/Danmakufu-Function-Mapping#shot-functions)
 3. [Object Functions](https://github.com/james7132/DanmakuUnity2D/wiki/Danmakufu-Function-Mapping#object-functions)
  1. [General Object Functions](https://github.com/james7132/DanmakuUnity2D/wiki/Danmakufu-Function-Mapping#general-object-functions)
- 2. 
+ 2. [Object Shot Functions](https://github.com/james7132/DanmakuUnity2D/wiki/Danmakufu-Function-Mapping#object-shot-functions)
+
 
 #Math Functions
 |Danmakufu Function|DanmakuUnity2D Function|Notes|
