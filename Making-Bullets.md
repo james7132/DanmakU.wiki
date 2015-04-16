@@ -1,4 +1,4 @@
-In DanmakuUnity2D, bullets are defined using **ProjectilePrefabs**. While ProjectilePrefabs are attached as behaviors to a GameObject, they are assets, and thus not intended to be used directly or through standard Unity prefab instantiation. Rather they're simply container objects that contain data about a bullet, created as a Prefab/GameObject for easy in-editor editing.
+In DanmakU, bullets are defined using **ProjectilePrefabs**. While ProjectilePrefabs are attached as behaviors to a GameObject, they are assets, and thus not intended to be used directly or through standard Unity prefab instantiation. Rather they're simply container objects that contain data about a bullet, created as a Prefab/GameObject for easy in-editor editing.
 
 A ProjectilePrefab has 4 components:
 * The ProjectilePrefab script itself.

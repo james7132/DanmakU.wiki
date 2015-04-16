@@ -1,4 +1,4 @@
-Danmaku Emitters is one of the most basic units of DanmakuUnity2D with a simple function: to fire Danmaku. It contains information of how to fire Danmaku in a given pattern. However, by itself it does nothing. It has a few required and optional components:
+Danmaku Emitters is one of the most basic units of DanmakU with a simple function: to fire Danmaku. It contains information of how to fire Danmaku in a given pattern. However, by itself it does nothing. It has a few required and optional components:
 
 Required:
 * Danmaku Prefab - **What** Danmaku should it fire.

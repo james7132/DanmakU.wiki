@@ -1,13 +1,13 @@
 ###Index
-1. [Math Functions](https://github.com/james7132/DanmakuUnity2D/wiki/Danmakufu-Function-Mapping#math-functions)
-2. [Shot Functions](https://github.com/james7132/DanmakuUnity2D/wiki/Danmakufu-Function-Mapping#shot-functions)
-3. [Object Functions](https://github.com/james7132/DanmakuUnity2D/wiki/Danmakufu-Function-Mapping#object-functions)
- 1. [General Object Functions](https://github.com/james7132/DanmakuUnity2D/wiki/Danmakufu-Function-Mapping#general-object-functions)
- 2. [Object Shot Functions](https://github.com/james7132/DanmakuUnity2D/wiki/Danmakufu-Function-Mapping#object-shot-functions)
+1. [Math Functions](https://github.com/james7132/DanmakU/wiki/Danmakufu-Function-Mapping#math-functions)
+2. [Shot Functions](https://github.com/james7132/DanmakU/wiki/Danmakufu-Function-Mapping#shot-functions)
+3. [Object Functions](https://github.com/james7132/DanmakU/wiki/Danmakufu-Function-Mapping#object-functions)
+ 1. [General Object Functions](https://github.com/james7132/DanmakU/wiki/Danmakufu-Function-Mapping#general-object-functions)
+ 2. [Object Shot Functions](https://github.com/james7132/DanmakU/wiki/Danmakufu-Function-Mapping#object-shot-functions)
 
 
 #Math Functions
-|Danmakufu Function|DanmakuUnity2D Function|Notes|
+|Danmakufu Function|DanmakU Function|Notes|
 |:--|:--|:--|
 |add|[+](https://msdn.microsoft.com/en-us/library/k1a63xkz.aspx)|Standard C# operator *|
 |subtract|[-](https://msdn.microsoft.com/en-us/library/wch5w409.aspx)|Standard C# operator *|
@@ -38,7 +38,7 @@
 
 #Shot Functions
 
-|Danmakufu Function|DanmakuUnity2D Function|Notes|
+|Danmakufu Function|DanmakU Function|Notes|
 |:--|:--|:--|
 |DeleteShotAll|Projectile.DeactivateAll||
 |DeleteShotInCircle|Currently no equivalent||
@@ -51,8 +51,8 @@
 |CreateLooseLaserA1|Currently no equivalent|TO IMPLEMENT: Lasers||
 |CreateStraightLaserA1|Currently no equivalent|TO IMPLEMENT: Lasers||
 |CreateCurveLaserA1|Currently no equivalent|TO IMPLEMENT: Lasers||
-|SetShotIntersectionCircle|No equivalent|[See here about collision detection](https://github.com/james7132/DanmakuUnity2D/wiki/DanmakuUnity2D-for-Danmakufu-Users#collision-detection)|
-|SetShotIntersectionLine|No equivalent|[See here about collision detection](https://github.com/james7132/DanmakuUnity2D/wiki/DanmakuUnity2D-for-Danmakufu-Users#collision-detection)|
+|SetShotIntersectionCircle|No equivalent|[See here about collision detection](https://github.com/james7132/DanmakU/wiki/DanmakU-for-Danmakufu-Users#collision-detection)|
+|SetShotIntersectionLine|No equivalent|[See here about collision detection](https://github.com/james7132/DanmakU/wiki/DanmakU-for-Danmakufu-Users#collision-detection)|
 |GetShotIdInCircleA1|Currently no equivalent||
 |GetShotIdInCircleA2|Currently no equivalent||
 |GetShotCount|Projectile.TotalCount, Projectile.ActiveCount|No distinction between player and enemy, so setting the target is not allowed|
@@ -62,7 +62,7 @@
 
 #Object Functions
 ##General Object Functions
-|Danmakufu Function|DanmakuUnity2D Function|Notes|
+|Danmakufu Function|DanmakU Function|Notes|
 |:--|:--|:--|
 |Obj_Delete|[Object.Destroy](http://docs.unity3d.com/ScriptReference/Object.Destroy.html)||
 |Obj_IsDeleted|x == null|Destroyed UnityEngine.Objects will return true when null-checked|
@@ -73,7 +73,7 @@
 
 ##Object Shot Functions
 
-|Danmakufu Function|DanmakuUnity2D Function|Notes|
+|Danmakufu Function|DanmakU Function|Notes|
 |:--|:--|:--|
 |ObjShot_Create|Projectile.Get||
 |ObjShot_Regist|Projectile.Activate||
