@@ -9,3 +9,4 @@ Welcome to the DanmakU wiki!
 2. For Danmakufu Scripters
  1. [DanmakU for Danmakufu Users](https://github.com/james7132/DanmakU/wiki/DanmakU-for-Danmakufu-Users)
  2. [Danmakufu to DanmakU Function Mapping](https://github.com/james7132/DanmakU/wiki/Danmakufu-Function-Mapping)
+3. [FAQ](https://github.com/Rhythmia/DanmakU/wiki/FAQ)
