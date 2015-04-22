@@ -3,7 +3,7 @@ Welcome to the DanmakU wiki!
 #Index
 1. An Absolute Beginner's Comprehensive Guide to Anything and Everything
  1. Installing Unity
- 2. Installing Danmaku Unity 2D
+ 2. Installing DanmakU
  3. Creating your first bullet
  4. Firing your First Bullet
 2. For Danmakufu Scripters
