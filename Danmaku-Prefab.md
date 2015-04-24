@@ -1,5 +1,7 @@
 In DanmakU, bullets are defined using **Danmaku Prefabs**. While DanmakuPrefabs are attached as behaviors to a GameObject, they are assets, and thus not intended to be used directly or through standard Unity prefab instantiation. Rather they're simply container objects that contain data about a bullet, created as a Prefab/GameObject for easy in-editor editing.
 
+DanmakuPrefab is a sealed class, you cannot derive new Prefab types from it.
+
 A DanmakuPrefab has 4 components:
 * The DanmakuPrefab script itself.
  * This denotes the GameObject as a DanmakuPrefab.
