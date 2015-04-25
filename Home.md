@@ -11,7 +11,7 @@ Welcome to the DanmakU wiki!
     1. [Danmaku Game Controller](https://github.com/Rhythmia/DanmakU/wiki/Danmaku-Game-Controller) - Controller for everything DanmakU.
     2. [Danmaku Field](https://github.com/Rhythmia/DanmakU/wiki/Danmaku-Field) - defined areas where bullets can move.
     3. [Danmaku Prefabs](https://github.com/Rhythmia/DanmakU/wiki/Danmaku-Prefab) - Creating your base bullets to fire.
-    4. [IDanmakuCollider/Danmaku Colliders](https://github.com/Rhythmia/DanmakU/wiki/Danmaku-Colliders) - Handling Danmaku Collisions
+    4. [Danmaku Colliders](https://github.com/Rhythmia/DanmakU/wiki/Danmaku-Colliders) - Handling bullet collisions
 3. [FAQ](https://github.com/Rhythmia/DanmakU/wiki/FAQ)
 5. For Danmakufu Scripters
  1. [DanmakU for Danmakufu Users](https://github.com/james7132/DanmakU/wiki/DanmakU-for-Danmakufu-Users)
