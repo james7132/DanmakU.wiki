@@ -1,4 +1,4 @@
-The **Danmaku Game Controller** is the driver behind all Danmaku actions. Without it, no bullet can be fired. Simply have one of these in every scene as you want to fire bullets in. If a Danmaku Game Controller does not exist in the current scene, on firing the first bullet, a default one will be instantiated for you.
+The **Danmaku Game Controller** is the driver behind all Danmaku actions. Without it, no bullet can be fired. Simply have one of these in every scene as you want to fire bullets in. If a Danmaku Game Controller does not exist in the current scene, on firing the first bullet, a default one will be automatically instantiated.
 
 The Danmaku Game Controller acts as a settings panel. It controls the overarching general behavior of all bullets created and used.
 
