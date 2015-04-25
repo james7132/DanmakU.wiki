@@ -8,11 +8,12 @@ Welcome to the DanmakU wiki!
  4. Firing your First Bullet
 2. Component Reference
  1. Core
-    1. [Danmaku Game Controller](https://github.com/Rhythmia/DanmakU/wiki/Danmaku-Game-Controller) - Controller for everything DanmakU.
-    2. [Danmaku Field](https://github.com/Rhythmia/DanmakU/wiki/Danmaku-Field) - defined areas where bullets can move.
-    3. [Danmaku Prefabs](https://github.com/Rhythmia/DanmakU/wiki/Danmaku-Prefab) - Creating your base bullets to fire.
-    4. [Danmaku Colliders](https://github.com/Rhythmia/DanmakU/wiki/Danmaku-Colliders) - Handling bullet collisions
-3. [FAQ](https://github.com/Rhythmia/DanmakU/wiki/FAQ)
+    1. [[Danmaku Game Controller|Danmaku-Game-Controller]] - Controller for everything DanmakU.
+    2. [[Danmaku Field|Danmaku-Field]] - defined areas where bullets can move.
+    3. [[Danmaku Prefabs|Danmaku-Prefab]] - Creating your base bullets to fire.
+    4. [[Danmaku Colliders|Danmaku-Colliders]] - Handling bullet collisions
+    5. [[Danmaku Controllers|Danmaku-Controllers]] - Custom 
+3. [[FAQ|FAQ]]
 5. For Danmakufu Scripters
- 1. [DanmakU for Danmakufu Users](https://github.com/james7132/DanmakU/wiki/DanmakU-for-Danmakufu-Users)
- 2. [Danmakufu to DanmakU Function Mapping](https://github.com/james7132/DanmakU/wiki/Danmakufu-Function-Mapping)
+ 1. [[DanmakU for Danmakufu Users|DanmakU-for-Danmakufu-Users]]
+ 2. [[Danmakufu to DanmakU Function Mapping|Danmakufu-Function-Mapping]]
