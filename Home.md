@@ -12,7 +12,7 @@ Welcome to the DanmakU wiki!
     2. [[Danmaku Field|Danmaku-Field]] - defined areas where bullets can move.
     3. [[Danmaku Prefabs|Danmaku-Prefab]] - Creating your base bullets to fire.
     4. [[Danmaku Colliders|Danmaku-Colliders]] - Handling bullet collisions
-    5. [[Danmaku Controllers|Danmaku-Controllers]] - Custom 
+    5. [[Danmaku Controllers|Danmaku-Controllers]] - High performance modifiers to add custom behavior to bullets. 
 3. [[FAQ|FAQ]]
 5. For Danmakufu Scripters
  1. [[DanmakU for Danmakufu Users|DanmakU-for-Danmakufu-Users]]
