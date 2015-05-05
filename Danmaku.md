@@ -1,0 +1,1 @@
+**Danmaku** or bullets, is the central point of DanmakU. One Danmaku object represents a single bullet.
