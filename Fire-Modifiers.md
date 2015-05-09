@@ -1,0 +1,1 @@
+Fire Modifiers are a powerful modular way of expanding the way bullets are fired.
