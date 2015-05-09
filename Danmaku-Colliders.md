@@ -1,6 +1,6 @@
 Danmaku Colliders and their interface equivalent `IDanmakuCollider` are the only ways to get Unity 2D colliders to interact with fired bullets.
 
-To make a script that is able to use an attached 2D collider to interact with bullets, either derive from the abstract Danmaku Collider class (which is a MonoBehaviour) or have your MonoBehaviour implement the `IDanmakuCollider` interface.
+To make a script that is able to use an attached 2D collider to interact with bullets, either derive from the abstract `DanmakuCollider` class (which is a MonoBehaviour) or have your MonoBehaviour implement the `IDanmakuCollider` interface.
 
 `DanmakuCollider` (the abstact class) derived classes also have a useful feature of filtering bullets. In the Inspector, there is a field for a Tag Filter. Enter any regular expression, and only the bullets with tags that match that will interact with the Danmaku Collider script.
 
