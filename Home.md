@@ -1,20 +1,11 @@
-Welcome to the DanmakU wiki!
+**DanmakU** is a Unity development kit for creating and manipulating hundreds to thousands of similar 2D objects in an efficient manner. For lack of a better descriptor, these objects are simply referred as *Danmaku*.
 
-#Index
-1. [[FAQ|FAQ]]
-2. An Absolute Beginner's Comprehensive Guide to Anything and Everything
- 1. Installing Unity
- 2. Installing DanmakU
- 3. Creating your first bullet
- 4. Firing your First Bullet
-2. Component Reference
- 1. Core
-    1. [[Danmaku Game Controller|Danmaku-Game-Controller]] - Controller for everything DanmakU.
-    2. [[Danmaku Field|Danmaku-Field]] - defined areas where bullets can move.
-    3. [[Danmaku Prefabs|Danmaku-Prefab]] - Creating your base bullets to fire.
-    4. [[Danmaku Colliders|Danmaku-Colliders]] - Handling bullet collisions
-    5. [[Danmaku Controllers|Danmaku-Controllers]] - High performance modifiers to add custom behavior to bullets. 
-3. [[Extensions|Extensions]]
-5. For Danmakufu Scripters
- 1. [[DanmakU for Danmakufu Users|DanmakU-for-Danmakufu-Users]]
- 2. [[Danmakufu to DanmakU Function Mapping|Danmakufu-Function-Mapping]]
+#Motivation
+In many games, most notably those of the bullet hell genre, there often is incentive to create very large numbers of lightweight and similar objects. Unfortunately in Unity, the traditional way of using GameObjects and Components to represent these objects, while powerful, carries a very large overhead in both computation time and memory, even if a developer uses object pooling, these problems persist. In the example of bullet hell games, most of these solutions usually choke the available processing power very quickly, even on the most powerful of computers.
+
+The key focuses of DanmakU, explicitly are:
+
+* Provide an easily editable interface for creating prefabs for Danmaku ([[Danmaku Prefabs|Danmaku Prefab]])
+* Simplify Spawning Danmaku in Complex Patterns ([[Fire Builders|Fire Builder]] and [[Danmaku Modifiers|Danmaku Modifier]])
+* Adding Complex Behaviors to Individual and Groups of Danmaku ([[Danmaku Controllers|Danmaku Controller]])
+* Handling Collisions between Danmaku and GameObjects ([[Danmaku Colliders|Danmaku Collider]])
