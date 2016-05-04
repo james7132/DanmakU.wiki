@@ -13,7 +13,7 @@
 |subtract|[-](https://msdn.microsoft.com/en-us/library/wch5w409.aspx)|Standard C# operator *|
 |multiply|[*](https://msdn.microsoft.com/en-us/library/z19tbbca.aspx)|Standard C# operator *|
 |divide|[/](https://msdn.microsoft.com/en-us/library/3b1ff23f.aspx)|Standard C# operator *|
-|remainder|[%](https://msdn.microsoft.com/en-us/library/0w4e0fzs.aspx)|Standard C# operator|
+|remainder|No Equivalent|
 |power|[Mathf.Pow](http://docs.unity3d.com/ScriptReference/Mathf.Pow.html)|
 |min|[Mathf.Min](http://docs.unity3d.com/ScriptReference/Mathf.Min.html)|
 |max|[Mathf.Max](http://docs.unity3d.com/ScriptReference/Mathf.Max.html)|
@@ -32,7 +32,7 @@
 |ceil|[Mathf.Ceil](http://docs.unity3d.com/ScriptReference/Mathf.Ceil.html), [Mathf.CeilToInt](http://docs.unity3d.com/ScriptReference/Mathf.CeilToInt.html)|
 |floor|[Mathf.Floor](http://docs.unity3d.com/ScriptReference/Mathf.Floor.html)|
 |absolute|[Mathf.Abs](http://docs.unity3d.com/ScriptReference/Mathf.Abs.html)|
-|modc|No Equivalent|
+|modc|[%](https://msdn.microsoft.com/en-us/library/0w4e0fzs.aspx)|Standard C# operator|
 
 \* - can be used with Vectors as well (Vector addition, subtraction, scalar multiplication, and scalar division)
 
